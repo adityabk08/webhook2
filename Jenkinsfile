@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running first.py...'
-                bat '"C:\Program Files\Python311\python.exe" first.py'
+                bat '"C:\\Program Files\\Python311\\python.exe" first.py'
             }
         }
 
